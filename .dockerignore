@@ -1,0 +1,11 @@
+node_modules
+_site
+.git
+.cache
+docs/.vuepress/.temp
+docs/.vuepress/.cache
+docs/.vuepress/dist
+.DS_Store
+*.log
+.gregale
+.env*

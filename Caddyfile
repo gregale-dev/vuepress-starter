@@ -1,0 +1,18 @@
+{
+    admin off
+    auto_https off
+    persist_config off
+}
+
+:{$PORT:8080} {
+    root * /srv
+    redir / /manual/ 308
+    respond /ready.txt "ready" 200
+    encode gzip
+    file_server
+
+    handle_errors 404 {
+        rewrite * /manual/404.html
+        file_server
+    }
+}
